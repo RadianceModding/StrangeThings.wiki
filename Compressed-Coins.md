@@ -1,0 +1,1 @@
+Compressed Coins are a compressed version of regular coins, and are used to make Coin Armours and some Accessories
