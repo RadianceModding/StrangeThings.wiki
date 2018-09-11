@@ -1,1 +1,1 @@
-More Souls are planned to be added, but currently we just aren't able to do that for various reasons. If you have any suggestions for what we should add though, comment or send an email to vizthex123@gmail.com
+More Souls are planned to be added, but currently we just aren't able to do that for various reasons. If you have any suggestions for what we should add though, send an email to vizthex123@gmail.com
