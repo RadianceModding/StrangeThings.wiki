@@ -12,3 +12,5 @@ items.
 **Skeleton Soul** - Drops from all Skeletons, used to make Ranged items
 
 **Zombie Soul** - Drops from Zombies, makes Melee items
+
+**Flight Soul** - Drops from sky creatures (Wyverns and Harpies), used to make flying things. Basically Souls of Flight but different-ish
