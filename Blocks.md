@@ -1,0 +1,1 @@
+There is currently only one block (or tile) in the game, the Soul Infuser. This is used to craft things with Souls.
