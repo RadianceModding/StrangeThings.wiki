@@ -1,1 +1,1 @@
-More things are planned to be added, but currently we just aren't able to do that for various reasons. If you have any suggestions for what we should add though, send an email to vizthex123@gmail.com
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O1ADTG2)
